@@ -3,7 +3,7 @@
 <h2 align="center">Learning Software Engineering</h2>
 
 <p align="center">
-  <strong>Backend Developer | Full-Stack Developer | Data Enthusiast</strong>
+  <strong>Backend | Full-Stack | Data Enthusiast</strong>
 </p>
 
 <p align="center">
@@ -27,9 +27,8 @@
       I'm learning Software Engineering at FUNiX, focusing on Backend Development and Data Processing.
       <ul>
         <li>Studying Software Engineering at FUNiX, continue to pursue bachelor's degree</li>
-        <li>Learn Software Engineering to create automated software used in life</li>
-        <li>Currently learning Data Structure Algorithm, Java, SpringBoot, REST APIs, MySQL</li>
-        <li>Previously learned C, Operating Systems, HTML, CSS, JavaScript</li>
+        <li>Currently learning Computer Network, Data Structure Algorithm, Java, SpringBoot, REST APIs, MySQL</li>
+        <li>Previously learned C (basic level), Operating Systems, HTML, CSS, JavaScript</li>
         <li>Developing practical projects to strengthen software engineering fundamentals and data            skills
         </li>
       </ul>
@@ -37,6 +36,7 @@
     <td width="50%"  valign="top">
       <h3>:pushpin: Featured Projects</h3>
       <ul>
+        <li><a href="https://github.com/kieudieungan5/Banking-Application_Repository-Based-Database-Management">Banking Application with Repository_Based Database Management</li>
         <li><a href="https://github.com/kieudieungan5/Banking-Transaction-Request-Response-UI">Banking Transaction Request Response UI</a></li>
         <li><a href="https://github.com/kieudieungan5/Concurrent-Banking-Transactions-Processing-">Concurrent Banking Transaction Processing</a></li>
         <li><a href="https://github.com/kieudieungan5/Traffice-Data-Processing-Pipeline-Visualization">Traffic Data Processing</a></li>
@@ -47,7 +47,7 @@
 </table>
 
 <p align="center">
-  <i>Contributing to and building practical software through continuous learning.</i>
+  <i>Continuous learning.</i>
 </p>
 
 <p align="center">
